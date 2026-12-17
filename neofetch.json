@@ -1,10 +1,10 @@
 {
   "sections": [
     {
-      "title": "nonamedotdev@github",
+      "title": "{{username}}@github",
       "fields": [
-        { "key": "Name", "value": "E." },
-        { "key": "Location", "value": "Germany" },
+        { "key": "Name", "value": "{{name}}" },
+        { "key": "Location", "value": "{{location}}" },
         { "key": "Created", "value": "{{created}}" },
         { "key": "Uptime", "value": "{{uptime}}" }
       ]
@@ -17,7 +17,7 @@
     },
     {
       "fields": [
-        { "key": "Hobbies.Software", "value": "Gamedev" },
+        { "key": "Hobbies.Software", "value": "Godot" },
         { "key": "Hobbies.Hardware", "value": "Arduino" }
       ]
     },
