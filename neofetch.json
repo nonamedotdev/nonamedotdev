@@ -5,8 +5,9 @@
       "fields": [
         { "key": "Name", "value": "{{name}}" },
         { "key": "Location", "value": "{{location}}" },
-        { "key": "Created", "value": "2021" },
-        { "key": "Uptime", "value": "{{uptime}}" }
+        { "key": "Created", "value": "{{created}}" },
+        { "key": "Uptime", "value": "{{uptime}}" },
+        { "key": "Company", "value": "{{company}}" }
       ]
     },
     {
@@ -17,7 +18,7 @@
     },
     {
       "fields": [
-        { "key": "Hobbies.Software", "value": "Godot" },
+        { "key": "Hobbies.Software", "value": "Gamedev" },
         { "key": "Hobbies.Hardware", "value": "Arduino" }
       ]
     },
@@ -25,7 +26,8 @@
       "title": "- Contact",
       "fields": [
         { "key": "Email", "value": "{{email}}" },
-        { "key": "Website", "value": "https://github.com/{{username}}" }
+        { "key": "Website", "value": "https://github.com/{{username}}" },
+        { "key": "Twitter", "value": "{{twitter}}" }
       ]
     }
   ],
