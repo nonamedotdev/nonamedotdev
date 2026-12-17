@@ -1,4 +1,8 @@
 {
+  {
+  "image": "https://github.com/nonamedotdev/nonamedotdev/blob/main/Linux.svg",
+  "removeBackground": true
+}
   "sections": [
     {
       "title": "{{username}}@github",
