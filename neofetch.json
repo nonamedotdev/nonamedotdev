@@ -1,7 +1,7 @@
 {
   "sections": [
     {
-      "title": "{{username}}@github",
+      "title": "nonamedotdev@github",
       "fields": [
         { "key": "Name", "value": "E." },
         { "key": "Location", "value": "Germany" },
