@@ -3,31 +3,30 @@
     {
       "title": "{{username}}@github",
       "fields": [
-        { "key": "Name", "value": "{{name}}" },
-        { "key": "Location", "value": "{{location}}" },
-        { "key": "Created", "value": "{{created}}" },
+        { "key": "OS", "value": "CachyOS x86_64" },
         { "key": "Uptime", "value": "{{uptime}}" },
-        { "key": "Company", "value": "{{company}}" }
+        { "key": "Location", "value": "Germany" },
+        { "key": "Created", "value": "{{created}}" }
       ]
     },
     {
       "fields": [
-        { "key": "Languages", "value": "{{languages}}" },
+        { "key": "Languages.Programming", "value": "{{languages}}" },
+        { "key": "Languages.Human", "value": "German, English, Turkish, Japanese" },
         { "key": "IDE", "value": "Zed, Neovim" }
       ]
     },
     {
       "fields": [
-        { "key": "Hobbies.Software", "value": "Gamedev" },
+        { "key": "Hobbies.Software", "value": "Gamedev, Selfhosting" },
         { "key": "Hobbies.Hardware", "value": "Arduino" }
       ]
     },
     {
       "title": "- Contact",
       "fields": [
-        { "key": "Email", "value": "{{email}}" },
-        { "key": "Website", "value": "https://github.com/{{username}}" },
-        { "key": "Twitter", "value": "{{twitter}}" }
+        { "key": "Email", "value": "nonamedotdev@pm.me" },
+        { "key": "Website", "value": "https://github.com/{{username}}" }
       ]
     }
   ],
