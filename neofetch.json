@@ -13,13 +13,13 @@
     {
       "fields": [
         { "key": "Languages", "value": "{{languages}}" },
-        { "key": "IDE", "value": "Cursor, VSCode, Neovim" }
+        { "key": "IDE", "value": "Zed, Neovim" }
       ]
     },
     {
       "fields": [
-        { "key": "Hobbies.Software", "value": "WebGL, WebGPU, AI/ML" },
-        { "key": "Hobbies.Hardware", "value": "Mechanical Keyboards" }
+        { "key": "Hobbies.Software", "value": "Gamedev" },
+        { "key": "Hobbies.Hardware", "value": "Arduino" }
       ]
     },
     {
