@@ -6,7 +6,7 @@
         { "key": "Name", "value": "E." },
         { "key": "Location", "value": "Germany" },
         { "key": "Created", "value": "{{created}}" },
-        { "key": "Uptime", "value": "{{uptime}}" },
+        { "key": "Uptime", "value": "{{uptime}}" }
       ]
     },
     {
@@ -25,8 +25,7 @@
       "title": "- Contact",
       "fields": [
         { "key": "Email", "value": "{{email}}" },
-        { "key": "Website", "value": "https://github.com/{{username}}" },
-        { "key": "Twitter", "value": "{{twitter}}" }
+        { "key": "Website", "value": "https://github.com/{{username}}" }
       ]
     }
   ],
