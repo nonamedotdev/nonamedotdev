@@ -9,7 +9,7 @@
       "fields": [
         { "key": "Name", "value": "{{name}}" },
         { "key": "Location", "value": "{{location}}" },
-        { "key": "Created", "value": "{{created}}" },
+        { "key": "Created", "value": "2021" },
         { "key": "Uptime", "value": "{{uptime}}" }
       ]
     },
