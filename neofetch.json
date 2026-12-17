@@ -5,9 +5,8 @@
       "fields": [
         { "key": "Name", "value": "E." },
         { "key": "Location", "value": "Germany" },
-        { "key": "Created", "value": "idr" },
+        { "key": "Created", "value": "{{created}}" },
         { "key": "Uptime", "value": "{{uptime}}" },
-        { "key": "Company", "value": "{{company}}" }
       ]
     },
     {
