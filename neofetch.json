@@ -1,9 +1,5 @@
 {
-  {
-  "image": "https://raw.githubusercontent.com/nonamedotdev/nonamedotdev/refs/heads/main/Linux.svg",
-  "coloredImage": true
-}
-  
+
   "sections": [
     {
       "title": "{{username}}@github",
